@@ -1,4 +1,4 @@
-[![Header](https://raw.githubusercontent.com/Alexcapo2022/AlexanderCruz/main/banner.jpeg "Header")](https://github.com/AlexanderCruz)
+[![Header](https://raw.githubusercontent.com/Alexcapo2022/AlexanderCruz/refs/heads/main/banner.jpeg "Header")](https://github.com/AlexanderCruz)
 
 ## &nbsp;Hola! <img src="https://raw.githubusercontent.com/Alexcapo2022/AlexanderCruz/refs/heads/main/wave.gif" width="22" style="width: 20px;" />
 
