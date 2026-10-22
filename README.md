@@ -28,12 +28,25 @@
 | <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/> ![MongoDB](https://img.shields.io/badge/mongodb-43853d.svg?style=for-the-badge&logo=mongodb&logoColor=white) <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/> | <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"/> ![BASH](https://img.shields.io/badge/Shell-2E3440.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![nvim](https://img.shields.io/badge/Nvim-black.svg?style=for-the-badge&logo=neovim) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Linux](https://img.shields.io/badge/archLinux-white?style=for-the-badge&logo=arch-linux) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white) |
  
 
- ## &#x1f4c8; Github Stats 
 
-<a href="https://github.com/Alexcapo2022" target="_blank" >
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Alexcapo2022&show_icons=true&line_height=27&count_private=true&theme=discord_old_blurple&bg_color=20232a&hide_border=true&hide_title=true" alt="My Github Stats"  /> 
-</a>
-<a href="https://github.com/Alexcapo2022" target="_blank">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alexcapo2022&count_private=false&hide=css,html&theme=discord_old_blurple&bg_color=20232a&hide_border=true&layout=compact&langs_count=6" />
-</a>
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div align="center">
+  <a href="https://github.com/Alexcapo2022">
+    <img
+      height="180"
+      align="center"
+      src="https://github-stats-extended.vercel.app/api?username=Alexcapo2022&show_icons=true&include_all_commits=true&show=reviews,prs_merged&theme=tokyonight&bg_color=20232a&hide_border=true"
+      alt="GitHub Stats de Alexcapo2022"
+    />
+  </a>
+  <a href="https://github.com/Alexcapo2022">
+    <img
+      height="180"
+      align="center"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Alexcapo2022&layout=compact&langs_count=8&hide=html,css&theme=tokyonight&bg_color=20232a&hide_border=true"
+      alt="Lenguajes más utilizados"
+    />
+  </a>
+</div>
 
